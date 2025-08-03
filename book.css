@@ -1,0 +1,266 @@
+body {
+  font-family: 'Lato', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+.navbar {
+  background-color:#EFF7FF;
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.nav-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: flex-end; /* Align navbar to the right */
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin: 0 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 400;
+  font-size: 1em;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #007bff;
+}
+
+.app-btn {
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1em;
+  margin-left: 30px;
+  transition: opacity 0.3s;
+}
+
+.app-btn:hover {
+  opacity: 0.9;
+}
+
+.book-now-header {
+  padding: 60px 20px;
+  background-color: #EFF7FF;
+  text-align: left; /* Keep heading and breadcrumb to the left */
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 3em;
+  margin: 0 0 15px;
+  font-weight: 700;
+  color: #333;
+}
+
+.breadcrumb {
+  font-size: 0.9em;
+  color: #666;
+  margin-bottom: 0;
+}
+
+.breadcrumb a {
+  text-decoration: none;
+  color: #666;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.booking-form {
+  padding: 60px 20px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  margin: 20px auto;
+  max-width: 1000px;
+}
+
+h2 {
+  font-size: 2em;
+  margin: 0 0 15px;
+  font-weight: 700;
+  color: #333;
+}
+
+p {
+  font-size: 1em;
+  color: #666;
+  margin: 0 0 30px;
+  max-width: 600px;
+}
+
+.form-wrapper {
+  display: flex;
+  gap: 40px;
+}
+
+.form-left, .form-right {
+  flex: 1;
+}
+
+.form-left h3 {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.form-left label {
+  display: block;
+  margin-bottom: 15px;
+  font-size: 1em;
+  color: #666;
+}
+
+.form-left input[type="checkbox"] {
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+.form-right .form-group {
+  margin-bottom: 25px;
+}
+
+.form-right label {
+  display: block;
+  font-size: 0.9em;
+  color: #666;
+  margin-bottom: 5px;
+  font-weight: 400;
+}
+
+.form-right input[type="date"],
+.form-right input[type="time"],
+.form-right textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1em;
+  background-color: #f9f9f9;
+  transition: border-color 0.3s;
+}
+
+.form-right input[type="date"]:focus,
+.form-right input[type="time"]:focus,
+.form-right textarea:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.form-right textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.bag-size {
+  display: flex;
+  gap: 10px;
+}
+
+.bag-size-btn {
+  padding: 10px 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background-color: #fff;
+  cursor: pointer;
+  font-size: 0.9em;
+  color: #333;
+  transition: all 0.3s;
+}
+
+.bag-size-btn.active {
+  background-color: #007bff;
+  color: #fff;
+  border-color: #007bff;
+}
+
+.bag-size-btn:hover {
+  background-color: #e6f0fa;
+}
+
+.form-right .form-group label input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+.confirm-btn {
+  background-color: #007bff;
+  color: #fff;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1em;
+  width: 100%;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.confirm-btn:hover {
+  background-color: #0056b3;
+}
+
+@media (max-width: 768px) {
+  .nav-wrapper {
+    flex-direction: column;
+    gap: 15px;
+  }
+  nav ul {
+    flex-direction: column;
+    text-align: right;
+  }
+  nav ul li {
+    margin: 10px 0;
+  }
+  .app-btn {
+    margin-left: 0;
+    margin-top: 10px;
+  }
+  .book-now-header {
+    padding: 40px 20px;
+  }
+  .form-wrapper {
+    flex-direction: column;
+  }
+  h1, h2 {
+    font-size: 2em;
+  }
+  p {
+    font-size: 0.9em;
+  }
+  .confirm-btn {
+    padding: 10px 20px;
+  }
+}

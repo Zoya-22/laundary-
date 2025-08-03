@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Book Now - The Laundry Hub</title>
+  <link rel="stylesheet" href="book.css" />
+  <link rel="icon" type="image/png" href="https://via.placeholder.com/32" /> <!-- Placeholder favicon -->
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-wrapper">
+    <nav>
+                <ul>
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="book.html" class="nav-link">Book Now</a></li>
+                    <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+                </ul>
+            </nav>
+      <a href="#" class="app-btn">Get The APP</a>
+    </div>
+  </header>
+
+  <section class="book-now-header">
+    <div class="container">
+      <h1>Book Now</h1>
+      <div class="breadcrumb">
+        <a href="#">Home</a> > <a href="#">Book Now</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="booking-form">
+    <div class="container">
+      <h2>Book Your Laundry</h2>
+      <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</p>
+      <div class="form-wrapper">
+        <div class="form-left">
+          <h3>Add-ons</h3>
+          <label><input type="checkbox" name="eco" checked> Eco Detergent</label>
+          <label><input type="checkbox" name="hangers" checked> Hangers</label>
+          <label><input type="checkbox" name="express" checked> Express Service</label>
+        </div>
+        <div class="form-right">
+          <div class="form-group">
+            <label>Pickup Date</label>
+            <input type="date" value="2025-07-19">
+          </div>
+          <div class="form-group">
+            <label>Pickup Time</label>
+            <input type="time" value="14:49">
+          </div>
+          <div class="form-group bag-size">
+            <label>Bag Size</label>
+            <button class="bag-size-btn active">Small (up to 5kg)</button>
+            <button class="bag-size-btn">Medium (up to 10kg)</button>
+            <button class="bag-size-btn">Large (up to 15kg)</button>
+          </div>
+          <div class="form-group">
+            <label>Special Instructions</label>
+            <textarea placeholder="Enter instructions..."></textarea>
+          </div>
+          <div class="form-group">
+            <label><input type="checkbox" name="subscribe" checked> Subscribe & Save (10% off)</label>
+          </div>
+          <button class="confirm-btn">Confirm Pickup</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+<script src="navbar.js"></script>
+</html>

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f9f9f9;
+        }
+
+        .navbar {
+            background-color: #f5f7fa;
+            padding: 15px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            text-align: center;
+        }
+
+        .nav-wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .app-btn {
+            background-color: #007bff;
+            color: #fff;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: opacity 0.3s;
+        }
+
+        .app-btn:hover {
+            opacity: 0.9;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 400;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #007bff;
+        }
+
+        .container {
+            display: flex;
+            width: 80%;
+            max-width: 800px;
+            background: #fff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+            margin-top: 20px;
+        }
+
+        .left-section, .right-section {
+            flex: 1;
+            padding: 40px;
+        }
+
+        .left-section {
+            background: #f1f1f1;
+        }
+
+        h1 {
+            color: #333;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .contact-info div {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .contact-info a {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            color: #333;
+        }
+
+        .contact-info img {
+            width: 24px;
+            height: 24px;
+            margin-right: 10px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .social-icons img {
+            width: 24px;
+            height: 24px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            color: #666;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        .form-group textarea {
+            height: 100px;
+            resize: none;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #1da1f2;
+            color: #fff;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1.1em;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #1a91da;
+        } .wrapper {
+  width: 100%;
+  padding: 60px;
+}
+
+.text-section {
+  max-width: 600px;
+  margin-bottom: 30px;
+}
+
+.text-section h1 {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.text-section p {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+/* Full-width blue section */
+.blue-section {
+  width: 100%;
+  height: 300px;
+  background-color: #b3e3fb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  margin-top: 20px;
+}
+
+.icon-wrapper img {
+  width: 60px;
+  height: 60px;
+}
+
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-wrapper">
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="book.html" class="nav-link">Book Now</a></li>
+                    <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+                </ul>
+            </nav>
+            <a href="#" class="app-btn">Get The APP</a>
+        </div>
+    </header>
+    <div class="container">
+        <div class="left-section">
+            <h1>Have Questions?<br>Get in Touch!</h1>
+            <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</p>
+            <div class="contact-info">
+                <div><a href="mailto:help@zipmylaundry.co.uk"><img src="https://img.icons8.com/ios-filled/24/000000/email.png" alt="Email icon">help@zipmylaundry.co.uk</a></div>
+                <div><a href="tel:+441234567890"><img src="https://img.icons8.com/ios-filled/24/000000/phone.png" alt="Phone icon">+44 1234 567890</a></div>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com"><img src="https://img.icons8.com/ios-filled/24/000000/facebook.png" alt="Facebook icon"></a>
+                    <a href="https://www.instagram.com"><img src="https://img.icons8.com/ios-filled/24/000000/instagram.png" alt="Instagram icon"></a>
+                    <a href="https://www.x.com"><img src="https://img.icons8.com/ios-filled/24/000000/twitter.png" alt="X icon"></a>
+                </div>
+            </div>
+        </div>
+        <div class="right-section">
+            <form>
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" value="Cameron Williamson" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" value="cameron.williamson@exampl.com" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Mobile Number</label>
+                    <input type="tel" id="phone" value="(303) 555-0105" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message"></textarea>
+                </div>
+                <button type="submit">Send Your Message</button>
+            </form>
+        </div>
+    </div>
+
+ <div class="wrapper">
+    <div class="text-section">
+      <h1>We currently serve Leicester City (LE1–LE5)</h1>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit lorem sagittis,
+        proin ut lectus sed ut. Enim egestas enim id duis.
+      </p>
+    </div>
+    
+   <div class="blue-section">
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2433.3666792893685!2d-1.1351713230978047!3d52.63687732205769!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4877613f0f927ea1%3A0x84272d3871c3760e!2sLeicester%2C%20UK!5e0!3m2!1sen!2s!4v1721901441950!5m2!1sen!2s"
+    width="100%"
+    height="300"
+    style="border:0; border-radius: 20px;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade"
+  ></iframe>
+</div>
+
+
+
+<script src="navbar.js"></script>
+
+
+<script>
+  // Validate Message
+  document.querySelector("form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    const message = document.getElementById("message").value.trim();
+
+    if (message === "") {
+      alert("Please enter your message before submitting.");
+    } else {
+      alert("Thank you! Your message has been sent.");
+      document.getElementById("message").value = ""; // Optional reset
+    }
+  });
+
+  // Scroll to form on APP button click
+  document.querySelector(".app-btn").addEventListener("click", function (e) {
+    e.preventDefault();
+    document.querySelector(".container").scrollIntoView({ behavior: "smooth" });
+  });
+
+  // Hover animation for social icons
+  const icons = document.querySelectorAll(".social-icons img");
+  icons.forEach((icon) => {
+    icon.addEventListener("mouseover", () => {
+      icon.style.transform = "scale(1.1)";
+      icon.style.transition = "transform 0.2s ease";
+    });
+    icon.addEventListener("mouseout", () => {
+      icon.style.transform = "scale(1)";
+    });
+  });
+</script>
+
+</body>
+</html>
